@@ -1,5 +1,7 @@
 {
-  "version": "1.0.11",
-  "revision": "12",
-  "timestamp": "2026-01-12 18:02:42 +0530"
+  "version": "1.0.103",
+  "stage": "stable",
+  "revision": "104",
+  "timestamp": "2026-05-06 12:18:27 +0530",
+  "feature": "Add farm tool depreciation schedule ledger"
 }
