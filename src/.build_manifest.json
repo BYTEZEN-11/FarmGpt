@@ -1,7 +1,7 @@
 {
-  "version": "1.0.103",
+  "version": "1.0.104",
   "stage": "stable",
-  "revision": "104",
-  "timestamp": "2026-05-06 12:18:27 +0530",
-  "feature": "Add farm tool depreciation schedule ledger"
+  "revision": "105",
+  "timestamp": "2026-05-06 19:46:50 +0530",
+  "feature": "Create rainwater harvesting potential calculator"
 }
