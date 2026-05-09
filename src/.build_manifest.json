@@ -1,7 +1,7 @@
 {
-  "version": "1.0.104",
+  "version": "1.0.105",
   "stage": "stable",
-  "revision": "105",
-  "timestamp": "2026-05-06 19:46:50 +0530",
-  "feature": "Create rainwater harvesting potential calculator"
+  "revision": "106",
+  "timestamp": "2026-05-09 12:09:12 +0530",
+  "feature": "Implement farm gate price comparison engine"
 }
