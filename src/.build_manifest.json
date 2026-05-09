@@ -1,7 +1,7 @@
 {
-  "version": "1.0.105",
+  "version": "1.0.106",
   "stage": "stable",
-  "revision": "106",
-  "timestamp": "2026-05-09 12:09:12 +0530",
-  "feature": "Implement farm gate price comparison engine"
+  "revision": "107",
+  "timestamp": "2026-05-09 16:13:03 +0530",
+  "feature": "Add crop lodging risk under strong wind analyzer"
 }
