@@ -1,7 +1,7 @@
 {
-  "version": "1.0.106",
+  "version": "1.0.107",
   "stage": "stable",
-  "revision": "107",
-  "timestamp": "2026-05-09 16:13:03 +0530",
-  "feature": "Add crop lodging risk under strong wind analyzer"
+  "revision": "108",
+  "timestamp": "2026-05-11 09:47:20 +0530",
+  "feature": "Create mobile responsive layout improvements for farmers"
 }
