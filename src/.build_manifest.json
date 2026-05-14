@@ -1,7 +1,7 @@
 {
-  "version": "1.0.108",
+  "version": "1.0.109",
   "stage": "stable",
-  "revision": "109",
-  "timestamp": "2026-05-11 14:03:37 +0530",
-  "feature": "Implement farm sensor battery health alerts"
+  "revision": "110",
+  "timestamp": "2026-05-14 12:32:58 +0530",
+  "feature": "Add soil texture triangle classification helper"
 }
