@@ -1,7 +1,7 @@
 {
-  "version": "1.0.109",
+  "version": "1.0.110",
   "stage": "stable",
-  "revision": "110",
-  "timestamp": "2026-05-14 12:32:58 +0530",
-  "feature": "Add soil texture triangle classification helper"
+  "revision": "111",
+  "timestamp": "2026-05-14 20:33:10 +0530",
+  "feature": "Create crop yield loss risk estimator"
 }
