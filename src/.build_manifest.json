@@ -1,7 +1,7 @@
 {
-  "version": "1.0.111",
+  "version": "1.0.112",
   "stage": "stable",
-  "revision": "112",
-  "timestamp": "2026-05-17 09:32:05 +0530",
-  "feature": "Implement automated voice assistance prompt module"
+  "revision": "113",
+  "timestamp": "2026-05-17 20:11:04 +0530",
+  "feature": "Add agricultural export quarantine compliance guide"
 }
