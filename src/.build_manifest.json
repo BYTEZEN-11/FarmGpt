@@ -1,7 +1,7 @@
 {
-  "version": "1.0.113",
+  "version": "1.0.114",
   "stage": "stable",
-  "revision": "114",
-  "timestamp": "2026-05-20 09:43:55 +0530",
-  "feature": "Create livestock weight gain projection charts"
+  "revision": "115",
+  "timestamp": "2026-05-20 15:25:07 +0530",
+  "feature": "Implement frost protection sprinkler automation logic"
 }
