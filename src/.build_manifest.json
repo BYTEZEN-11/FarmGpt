@@ -1,7 +1,7 @@
 {
-  "version": "1.0.112",
+  "version": "1.0.113",
   "stage": "stable",
-  "revision": "113",
-  "timestamp": "2026-05-17 20:11:04 +0530",
-  "feature": "Add agricultural export quarantine compliance guide"
+  "revision": "114",
+  "timestamp": "2026-05-20 09:43:55 +0530",
+  "feature": "Create livestock weight gain projection charts"
 }
