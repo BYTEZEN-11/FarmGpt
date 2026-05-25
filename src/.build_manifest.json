@@ -1,7 +1,7 @@
 {
-  "version": "1.0.118",
+  "version": "1.0.119",
   "stage": "stable",
-  "revision": "119",
-  "timestamp": "2026-05-25 15:59:16 +0530",
-  "feature": "Add organic certification audit report generator"
+  "revision": "120",
+  "timestamp": "2026-05-25 19:42:45 +0530",
+  "feature": "Create crop post-harvest loss prevention guide"
 }
