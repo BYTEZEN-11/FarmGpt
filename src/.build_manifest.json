@@ -1,7 +1,7 @@
 {
-  "version": "1.0.116",
+  "version": "1.0.117",
   "stage": "stable",
-  "revision": "117",
-  "timestamp": "2026-05-22 14:39:05 +0530",
-  "feature": "Create seed viability germination test tracker"
+  "revision": "118",
+  "timestamp": "2026-05-25 10:42:37 +0530",
+  "feature": "Implement precision spraying nozzle selector"
 }
