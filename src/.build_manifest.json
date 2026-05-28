@@ -1,7 +1,7 @@
 {
-  "version": "1.0.121",
+  "version": "1.0.122",
   "stage": "stable",
-  "revision": "122",
-  "timestamp": "2026-05-28 16:08:42 +0530",
-  "feature": "Add soil heavy metal screening checker"
+  "revision": "123",
+  "timestamp": "2026-05-28 20:29:20 +0530",
+  "feature": "Create seasonal crop insurance claim filing wizard"
 }
