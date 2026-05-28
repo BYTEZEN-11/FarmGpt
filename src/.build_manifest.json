@@ -1,7 +1,7 @@
 {
-  "version": "1.0.120",
+  "version": "1.0.121",
   "stage": "stable",
-  "revision": "121",
-  "timestamp": "2026-05-28 10:15:16 +0530",
-  "feature": "Implement farm fence security sensor monitor"
+  "revision": "122",
+  "timestamp": "2026-05-28 16:08:42 +0530",
+  "feature": "Add soil heavy metal screening checker"
 }
