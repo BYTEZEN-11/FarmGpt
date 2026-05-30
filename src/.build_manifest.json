@@ -1,7 +1,7 @@
 {
-  "version": "1.0.122",
+  "version": "1.0.123",
   "stage": "stable",
-  "revision": "123",
-  "timestamp": "2026-05-28 20:29:20 +0530",
-  "feature": "Create seasonal crop insurance claim filing wizard"
+  "revision": "124",
+  "timestamp": "2026-05-30 09:00:29 +0530",
+  "feature": "Implement greenhouse ventilation fan speed regulator"
 }
