@@ -1,7 +1,7 @@
 {
-  "version": "1.0.124",
+  "version": "1.0.125",
   "stage": "stable",
-  "revision": "125",
-  "timestamp": "2026-05-30 18:36:06 +0530",
-  "feature": "Add pasture biomass density mapping module"
+  "revision": "126",
+  "timestamp": "2026-06-02 09:34:13 +0530",
+  "feature": "Create agricultural cooperative bulk buying portal"
 }
