@@ -1,7 +1,7 @@
 {
-  "version": "1.0.126",
+  "version": "1.0.127",
   "stage": "stable",
-  "revision": "127",
-  "timestamp": "2026-06-02 18:16:08 +0530",
-  "feature": "Implement farm water quality salinity tester"
+  "revision": "128",
+  "timestamp": "2026-06-05 10:56:04 +0530",
+  "feature": "Add harvest grain moisture loss correction"
 }
