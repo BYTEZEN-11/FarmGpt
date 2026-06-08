@@ -1,7 +1,7 @@
 {
-  "version": "1.0.129",
+  "version": "1.0.130",
   "stage": "stable",
-  "revision": "130",
-  "timestamp": "2026-06-05 19:28:53 +0530",
-  "feature": "Implement smart tractor GPS navigation logging"
+  "revision": "131",
+  "timestamp": "2026-06-08 11:39:51 +0530",
+  "feature": "Add livestock pedigree genealogy tracking"
 }
