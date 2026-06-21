@@ -1,7 +1,7 @@
 {
-  "version": "1.0.141",
+  "version": "1.0.142",
   "stage": "stable",
-  "revision": "142",
-  "timestamp": "2026-06-21 09:05:40 +0530",
-  "feature": "Implement pesticide resistance management planner"
+  "revision": "143",
+  "timestamp": "2026-06-21 17:53:17 +0530",
+  "feature": "Add farm road network maintenance tracker"
 }
