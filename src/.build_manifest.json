@@ -1,7 +1,7 @@
 {
-  "version": "1.0.140",
+  "version": "1.0.141",
   "stage": "stable",
-  "revision": "141",
-  "timestamp": "2026-06-18 20:57:58 +0530",
-  "feature": "Create cold chain delivery truck temperature tracker"
+  "revision": "142",
+  "timestamp": "2026-06-21 09:05:40 +0530",
+  "feature": "Implement pesticide resistance management planner"
 }
