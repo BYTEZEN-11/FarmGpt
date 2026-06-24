@@ -1,7 +1,7 @@
 {
-  "version": "1.0.142",
+  "version": "1.0.143",
   "stage": "stable",
-  "revision": "143",
-  "timestamp": "2026-06-21 17:53:17 +0530",
-  "feature": "Add farm road network maintenance tracker"
+  "revision": "144",
+  "timestamp": "2026-06-24 09:00:21 +0530",
+  "feature": "Create smart beehive acoustic anomaly detector"
 }
