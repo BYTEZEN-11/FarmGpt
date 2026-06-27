@@ -1,7 +1,7 @@
 {
-  "version": "1.0.145",
+  "version": "1.0.146",
   "stage": "stable",
-  "revision": "146",
-  "timestamp": "2026-06-24 19:47:28 +0530",
-  "feature": "Add fruit grading size classification tool"
+  "revision": "147",
+  "timestamp": "2026-06-27 12:35:00 +0530",
+  "feature": "Create farm solar dryer air velocity optimizer"
 }
