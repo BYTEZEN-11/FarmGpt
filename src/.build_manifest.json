@@ -1,7 +1,7 @@
 {
-  "version": "1.0.148",
+  "version": "1.0.149",
   "stage": "stable",
-  "revision": "149",
-  "timestamp": "2026-06-29 10:34:02 +0530",
-  "feature": "Add farm equipment spare parts inventory manager"
+  "revision": "150",
+  "timestamp": "2026-06-29 20:23:37 +0530",
+  "feature": "Create crop flowering stage sunlight hour tracker"
 }
