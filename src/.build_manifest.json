@@ -1,7 +1,7 @@
 {
-  "version": "1.0.147",
+  "version": "1.0.148",
   "stage": "stable",
-  "revision": "148",
-  "timestamp": "2026-06-27 14:04:56 +0530",
-  "feature": "Implement livestock water trough level sensor"
+  "revision": "149",
+  "timestamp": "2026-06-29 10:34:02 +0530",
+  "feature": "Add farm equipment spare parts inventory manager"
 }
