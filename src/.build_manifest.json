@@ -1,7 +1,7 @@
 {
-  "version": "1.0.150",
+  "version": "1.0.151",
   "stage": "stable",
-  "revision": "151",
-  "timestamp": "2026-07-02 10:27:08 +0530",
-  "feature": "Implement drip emitter clogging alert system"
+  "revision": "152",
+  "timestamp": "2026-07-02 14:19:23 +0530",
+  "feature": "Add soil microbial respiration rate estimator"
 }
