@@ -1,7 +1,7 @@
 {
-  "version": "1.0.151",
+  "version": "1.0.152",
   "stage": "stable",
-  "revision": "152",
-  "timestamp": "2026-07-02 14:19:23 +0530",
-  "feature": "Add soil microbial respiration rate estimator"
+  "revision": "153",
+  "timestamp": "2026-07-05 09:57:22 +0530",
+  "feature": "Create farm safety incident reporting workflow"
 }
