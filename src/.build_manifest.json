@@ -1,7 +1,7 @@
 {
-  "version": "1.0.153",
+  "version": "1.0.154",
   "stage": "stable",
-  "revision": "154",
-  "timestamp": "2026-07-05 15:43:15 +0530",
-  "feature": "Implement crop canopy light interception model"
+  "revision": "155",
+  "timestamp": "2026-07-07 11:06:22 +0530",
+  "feature": "Add farm produce traceability QR code generator"
 }
