@@ -1,7 +1,7 @@
 {
-  "version": "1.0.154",
+  "version": "1.0.155",
   "stage": "stable",
-  "revision": "155",
-  "timestamp": "2026-07-07 11:06:22 +0530",
-  "feature": "Add farm produce traceability QR code generator"
+  "revision": "156",
+  "timestamp": "2026-07-07 16:39:47 +0530",
+  "feature": "Create agricultural subsidy scheme lookup tool"
 }
