@@ -1,7 +1,7 @@
 {
-  "version": "1.0.157",
+  "version": "1.0.158",
   "stage": "stable",
-  "revision": "158",
-  "timestamp": "2026-07-10 09:55:10 +0530",
-  "feature": "Add dairy milk chilling speed validation"
+  "revision": "159",
+  "timestamp": "2026-07-10 14:56:26 +0530",
+  "feature": "Create farm biogas generation volume monitor"
 }
