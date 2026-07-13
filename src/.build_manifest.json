@@ -1,7 +1,7 @@
 {
-  "version": "1.0.159",
+  "version": "1.0.160",
   "stage": "stable",
-  "revision": "160",
-  "timestamp": "2026-07-10 18:11:47 +0530",
-  "feature": "Implement organic weed control thermal burner timer"
+  "revision": "161",
+  "timestamp": "2026-07-13 10:50:59 +0530",
+  "feature": "Add crop frost damage recovery protocol"
 }
