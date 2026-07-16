@@ -1,7 +1,7 @@
 {
-  "version": "1.0.162",
+  "version": "1.0.163",
   "stage": "stable",
-  "revision": "163",
-  "timestamp": "2026-07-13 19:17:10 +0530",
-  "feature": "Implement smart irrigation valve group controller"
+  "revision": "164",
+  "timestamp": "2026-07-16 09:24:55 +0530",
+  "feature": "Add soil infiltration rate measurement logger"
 }
