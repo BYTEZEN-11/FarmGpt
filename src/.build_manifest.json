@@ -1,7 +1,7 @@
 {
-  "version": "1.0.163",
+  "version": "1.0.164",
   "stage": "stable",
-  "revision": "164",
-  "timestamp": "2026-07-16 09:24:55 +0530",
-  "feature": "Add soil infiltration rate measurement logger"
+  "revision": "165",
+  "timestamp": "2026-07-16 14:54:30 +0530",
+  "feature": "Create grain cleaning and grading batch tracker"
 }
