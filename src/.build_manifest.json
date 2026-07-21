@@ -1,7 +1,7 @@
 {
-  "version": "1.0.166",
+  "version": "1.0.167",
   "stage": "stable",
-  "revision": "167",
-  "timestamp": "2026-07-18 17:22:19 +0530",
-  "feature": "Add seed coating chemical treatment safety guide"
+  "revision": "168",
+  "timestamp": "2026-07-21 10:14:01 +0530",
+  "feature": "Create greenhouse shade net deployment scheduler"
 }
