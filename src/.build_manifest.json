@@ -1,7 +1,7 @@
 {
-  "version": "1.0.168",
+  "version": "1.0.169",
   "stage": "stable",
-  "revision": "169",
-  "timestamp": "2026-07-21 19:12:25 +0530",
-  "feature": "Implement farm windbreak tree planting guide"
+  "revision": "170",
+  "timestamp": "2026-07-24 10:17:55 +0530",
+  "feature": "Add crop maturity index refractometer logger"
 }
