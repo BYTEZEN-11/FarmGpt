@@ -1,7 +1,7 @@
 {
-  "version": "1.0.172",
+  "version": "1.0.173",
   "stage": "stable",
-  "revision": "173",
-  "timestamp": "2026-07-26 12:43:53 +0530",
-  "feature": "Add farm building structural maintenance log"
+  "revision": "174",
+  "timestamp": "2026-07-26 18:21:01 +0530",
+  "feature": "Create seasonal pest migration alert tracker"
 }
