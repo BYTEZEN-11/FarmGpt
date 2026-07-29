@@ -1,7 +1,7 @@
 {
-  "version": "1.0.175",
+  "version": "1.0.176",
   "stage": "stable",
-  "revision": "176",
-  "timestamp": "2026-07-29 14:37:16 +0530",
-  "feature": "Add soil bulk density calculation module"
+  "revision": "177",
+  "timestamp": "2026-07-29 18:06:38 +0530",
+  "feature": "Create crop harvest labor team assignment view"
 }
