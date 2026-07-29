@@ -1,7 +1,7 @@
 {
-  "version": "1.0.173",
+  "version": "1.0.174",
   "stage": "stable",
-  "revision": "174",
-  "timestamp": "2026-07-26 18:21:01 +0530",
-  "feature": "Create seasonal pest migration alert tracker"
+  "revision": "175",
+  "timestamp": "2026-07-29 09:56:16 +0530",
+  "feature": "Implement agricultural machinery lease scheduler"
 }
