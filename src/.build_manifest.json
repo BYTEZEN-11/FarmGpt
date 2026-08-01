@@ -1,7 +1,7 @@
 {
-  "version": "1.0.176",
+  "version": "1.0.177",
   "stage": "stable",
-  "revision": "177",
-  "timestamp": "2026-07-29 18:06:38 +0530",
-  "feature": "Create crop harvest labor team assignment view"
+  "revision": "178",
+  "timestamp": "2026-08-01 12:22:46 +0530",
+  "feature": "Implement farm solar inverter energy export monitor"
 }
