@@ -1,7 +1,7 @@
 {
-  "version": "1.0.177",
+  "version": "1.0.178",
   "stage": "stable",
-  "revision": "178",
-  "timestamp": "2026-08-01 12:22:46 +0530",
-  "feature": "Implement farm solar inverter energy export monitor"
+  "revision": "179",
+  "timestamp": "2026-08-01 20:20:27 +0530",
+  "feature": "Add poultry brooding temperature curve controller"
 }
