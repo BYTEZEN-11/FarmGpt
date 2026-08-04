@@ -1,7 +1,7 @@
 {
-  "version": "1.0.178",
+  "version": "1.0.179",
   "stage": "stable",
-  "revision": "179",
-  "timestamp": "2026-08-01 20:20:27 +0530",
-  "feature": "Add poultry brooding temperature curve controller"
+  "revision": "180",
+  "timestamp": "2026-08-04 09:24:57 +0530",
+  "feature": "Create farm water footprint sustainability index"
 }
