@@ -1,7 +1,7 @@
 {
-  "version": "1.0.187",
+  "version": "1.0.188",
   "stage": "stable",
-  "revision": "188",
-  "timestamp": "2026-08-14 11:57:19 +0530",
-  "feature": "Add livestock automated ear tag scanner integration"
+  "revision": "189",
+  "timestamp": "2026-08-14 15:42:26 +0530",
+  "feature": "Create farm produce pre-cooling temperature logger"
 }
