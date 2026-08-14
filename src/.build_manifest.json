@@ -1,7 +1,7 @@
 {
-  "version": "1.0.186",
+  "version": "1.0.187",
   "stage": "stable",
-  "revision": "187",
-  "timestamp": "2026-08-12 19:54:07 +0530",
-  "feature": "Implement crop stomatal conductance calculation"
+  "revision": "188",
+  "timestamp": "2026-08-14 11:57:19 +0530",
+  "feature": "Add livestock automated ear tag scanner integration"
 }
