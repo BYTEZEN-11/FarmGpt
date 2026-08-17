@@ -1,7 +1,7 @@
 {
-  "version": "1.0.190",
+  "version": "1.0.191",
   "stage": "stable",
-  "revision": "191",
-  "timestamp": "2026-08-17 11:35:08 +0530",
-  "feature": "Add farm compost turning aeration reminder"
+  "revision": "192",
+  "timestamp": "2026-08-17 15:26:42 +0530",
+  "feature": "Create agricultural tariff and export duty lookup"
 }
