@@ -1,7 +1,7 @@
 {
-  "version": "1.0.189",
+  "version": "1.0.190",
   "stage": "stable",
-  "revision": "190",
-  "timestamp": "2026-08-14 20:25:44 +0530",
-  "feature": "Implement soil aggregate stability diagnostic tool"
+  "revision": "191",
+  "timestamp": "2026-08-17 11:35:08 +0530",
+  "feature": "Add farm compost turning aeration reminder"
 }
