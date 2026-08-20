@@ -1,7 +1,7 @@
 {
-  "version": "1.0.192",
+  "version": "1.0.193",
   "stage": "stable",
-  "revision": "193",
-  "timestamp": "2026-08-20 12:43:47 +0530",
-  "feature": "Implement vineyard canopy trellis management tool"
+  "revision": "194",
+  "timestamp": "2026-08-20 15:39:36 +0530",
+  "feature": "Add farm reservoir siltation depth estimation"
 }
