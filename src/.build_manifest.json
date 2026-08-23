@@ -1,7 +1,7 @@
 {
-  "version": "1.0.193",
+  "version": "1.0.194",
   "stage": "stable",
-  "revision": "194",
-  "timestamp": "2026-08-20 15:39:36 +0530",
-  "feature": "Add farm reservoir siltation depth estimation"
+  "revision": "195",
+  "timestamp": "2026-08-23 11:25:35 +0530",
+  "feature": "Create precision herbicide spot-spraying calculator"
 }
