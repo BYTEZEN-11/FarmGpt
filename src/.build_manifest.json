@@ -1,7 +1,7 @@
 {
-  "version": "1.0.196",
+  "version": "1.0.197",
   "stage": "stable",
-  "revision": "197",
-  "timestamp": "2026-08-25 11:13:27 +0530",
-  "feature": "Add crop vegetative index NDVI processing pipeline"
+  "revision": "198",
+  "timestamp": "2026-08-25 20:37:38 +0530",
+  "feature": "Create farm boundary fencing repair schedule"
 }
