@@ -1,7 +1,7 @@
 {
-  "version": "1.0.197",
+  "version": "1.0.198",
   "stage": "stable",
-  "revision": "198",
-  "timestamp": "2026-08-25 20:37:38 +0530",
-  "feature": "Create farm boundary fencing repair schedule"
+  "revision": "199",
+  "timestamp": "2026-08-28 11:29:28 +0530",
+  "feature": "Implement farm biogas digestate fertilizer calculator"
 }
