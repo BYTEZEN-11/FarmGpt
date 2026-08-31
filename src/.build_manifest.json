@@ -1,7 +1,7 @@
 {
-  "version": "1.0.199",
+  "version": "1.0.200",
   "stage": "stable",
-  "revision": "200",
-  "timestamp": "2026-08-28 17:43:13 +0530",
-  "feature": "Add seasonal flood inundation risk map layer"
+  "revision": "201",
+  "timestamp": "2026-08-31 11:30:50 +0530",
+  "feature": "Create orchard fruit thinning rate optimizer"
 }
