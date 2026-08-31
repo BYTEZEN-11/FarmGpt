@@ -1,7 +1,7 @@
 {
-  "version": "1.0.201",
+  "version": "1.0.202",
   "stage": "stable",
-  "revision": "202",
-  "timestamp": "2026-08-31 14:42:05 +0530",
-  "feature": "Implement agricultural extension officer visit planner"
+  "revision": "203",
+  "timestamp": "2026-08-31 20:32:42 +0530",
+  "feature": "Add soil electrical conductivity salinity mapper"
 }
