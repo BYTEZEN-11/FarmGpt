@@ -1,7 +1,7 @@
 {
-  "version": "1.0.207",
+  "version": "1.0.208",
   "stage": "stable",
-  "revision": "208",
-  "timestamp": "2026-09-05 18:15:30 +0530",
-  "feature": "Implement precision seeding singulation accuracy tracker"
+  "revision": "209",
+  "timestamp": "2026-09-08 09:29:26 +0530",
+  "feature": "Add grain silo temperature cable sensor monitor"
 }
