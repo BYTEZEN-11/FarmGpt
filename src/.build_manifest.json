@@ -1,7 +1,7 @@
 {
-  "version": "1.0.210",
+  "version": "1.0.211",
   "stage": "stable",
-  "revision": "211",
-  "timestamp": "2026-09-11 12:31:25 +0530",
-  "feature": "Implement organic farming soil fertility transition guide"
+  "revision": "212",
+  "timestamp": "2026-09-11 15:09:41 +0530",
+  "feature": "Add crop leaf wetness duration forecasting"
 }
