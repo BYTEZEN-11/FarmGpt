@@ -1,7 +1,7 @@
 {
-  "version": "1.0.209",
+  "version": "1.0.210",
   "stage": "stable",
-  "revision": "210",
-  "timestamp": "2026-09-08 19:36:12 +0530",
-  "feature": "Create farm workers safety equipment compliance tracker"
+  "revision": "211",
+  "timestamp": "2026-09-11 12:31:25 +0530",
+  "feature": "Implement organic farming soil fertility transition guide"
 }
