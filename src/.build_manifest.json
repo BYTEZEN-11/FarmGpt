@@ -1,7 +1,7 @@
 {
-  "version": "1.0.218",
+  "version": "1.0.219",
   "stage": "stable",
-  "revision": "219",
-  "timestamp": "2026-09-21 09:29:08 +0530",
-  "feature": "Create farm equipment hydraulic oil replacement alert"
+  "revision": "220",
+  "timestamp": "2026-09-21 20:29:42 +0530",
+  "feature": "Implement crop pollen viability temperature tracker"
 }
