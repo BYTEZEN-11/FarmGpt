@@ -1,7 +1,7 @@
 {
-  "version": "1.0.220",
+  "version": "1.0.221",
   "stage": "stable",
-  "revision": "221",
-  "timestamp": "2026-09-24 11:48:57 +0530",
-  "feature": "Add agricultural groundwater recharge well monitor"
+  "revision": "222",
+  "timestamp": "2026-09-24 17:39:52 +0530",
+  "feature": "Create pasture weed eradication tracking board"
 }
