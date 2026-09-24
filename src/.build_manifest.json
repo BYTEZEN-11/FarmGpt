@@ -1,7 +1,7 @@
 {
-  "version": "1.0.219",
+  "version": "1.0.220",
   "stage": "stable",
-  "revision": "220",
-  "timestamp": "2026-09-21 20:29:42 +0530",
-  "feature": "Implement crop pollen viability temperature tracker"
+  "revision": "221",
+  "timestamp": "2026-09-24 11:48:57 +0530",
+  "feature": "Add agricultural groundwater recharge well monitor"
 }
