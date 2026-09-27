@@ -1,7 +1,7 @@
 {
-  "version": "1.0.222",
+  "version": "1.0.223",
   "stage": "stable",
-  "revision": "223",
-  "timestamp": "2026-09-27 12:53:58 +0530",
-  "feature": "Implement farm produce direct-to-consumer sales ledger"
+  "revision": "224",
+  "timestamp": "2026-09-27 18:28:57 +0530",
+  "feature": "Add cattle grazing GPS collar geofencing alert"
 }
