@@ -1,7 +1,7 @@
 {
-  "version": "1.0.221",
+  "version": "1.0.222",
   "stage": "stable",
-  "revision": "222",
-  "timestamp": "2026-09-24 17:39:52 +0530",
-  "feature": "Create pasture weed eradication tracking board"
+  "revision": "223",
+  "timestamp": "2026-09-27 12:53:58 +0530",
+  "feature": "Implement farm produce direct-to-consumer sales ledger"
 }
