@@ -1,7 +1,7 @@
 {
-  "version": "1.0.223",
+  "version": "1.0.224",
   "stage": "stable",
-  "revision": "224",
-  "timestamp": "2026-09-27 18:28:57 +0530",
-  "feature": "Add cattle grazing GPS collar geofencing alert"
+  "revision": "225",
+  "timestamp": "2026-09-30 10:47:55 +0530",
+  "feature": "Create farm irrigation reservoir evaporation calculator"
 }
