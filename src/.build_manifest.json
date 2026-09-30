@@ -1,7 +1,7 @@
 {
-  "version": "1.0.224",
+  "version": "1.0.225",
   "stage": "stable",
-  "revision": "225",
-  "timestamp": "2026-09-30 10:47:55 +0530",
-  "feature": "Create farm irrigation reservoir evaporation calculator"
+  "revision": "226",
+  "timestamp": "2026-09-30 17:28:16 +0530",
+  "feature": "Implement precision harvest yield monitor calibration"
 }
