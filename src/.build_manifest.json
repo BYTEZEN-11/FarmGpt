@@ -1,7 +1,7 @@
 {
-  "version": "1.0.226",
+  "version": "1.0.227",
   "stage": "stable",
-  "revision": "227",
-  "timestamp": "2026-10-02 10:53:40 +0530",
-  "feature": "Add organic pest trap pheromone lure replacement schedule"
+  "revision": "228",
+  "timestamp": "2026-10-02 16:49:49 +0530",
+  "feature": "Create farm solar battery state of charge gauge"
 }
