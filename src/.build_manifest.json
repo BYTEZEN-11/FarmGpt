@@ -1,7 +1,7 @@
 {
-  "version": "1.0.225",
+  "version": "1.0.226",
   "stage": "stable",
-  "revision": "226",
-  "timestamp": "2026-09-30 17:28:16 +0530",
-  "feature": "Implement precision harvest yield monitor calibration"
+  "revision": "227",
+  "timestamp": "2026-10-02 10:53:40 +0530",
+  "feature": "Add organic pest trap pheromone lure replacement schedule"
 }
