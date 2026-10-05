@@ -1,7 +1,7 @@
 {
-  "version": "1.0.227",
+  "version": "1.0.228",
   "stage": "stable",
-  "revision": "228",
-  "timestamp": "2026-10-02 16:49:49 +0530",
-  "feature": "Create farm solar battery state of charge gauge"
+  "revision": "229",
+  "timestamp": "2026-10-05 12:40:15 +0530",
+  "feature": "Implement crop heat wave mitigation water spray advice"
 }
