@@ -1,7 +1,7 @@
 {
-  "version": "1.0.231",
+  "version": "1.0.232",
   "stage": "stable",
-  "revision": "232",
-  "timestamp": "2026-10-08 15:21:20 +0530",
-  "feature": "Implement soil percolation test result recorder"
+  "revision": "233",
+  "timestamp": "2026-10-08 18:08:09 +0530",
+  "feature": "Add agricultural export phytosanitary certificate manager"
 }
