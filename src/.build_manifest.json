@@ -1,7 +1,7 @@
 {
-  "version": "1.0.229",
+  "version": "1.0.230",
   "stage": "stable",
-  "revision": "230",
-  "timestamp": "2026-10-05 16:28:04 +0530",
-  "feature": "Add farm machinery operator certification database"
+  "revision": "231",
+  "timestamp": "2026-10-08 11:18:15 +0530",
+  "feature": "Create poultry house ammonia level warning detector"
 }
