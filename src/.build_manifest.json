@@ -1,7 +1,7 @@
 {
-  "version": "1.0.235",
+  "version": "1.0.236",
   "stage": "stable",
-  "revision": "236",
-  "timestamp": "2026-10-13 09:26:26 +0530",
-  "feature": "Add crop growth degree day accumulation tracker"
+  "revision": "237",
+  "timestamp": "2026-10-13 16:34:29 +0530",
+  "feature": "Create farm electricity tariff time-of-use optimizer"
 }
