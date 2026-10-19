@@ -1,7 +1,7 @@
 {
-  "version": "1.0.238",
+  "version": "1.0.239",
   "stage": "stable",
-  "revision": "239",
-  "timestamp": "2026-10-16 20:26:24 +0530",
-  "feature": "Add cattle herd calving date prediction model"
+  "revision": "240",
+  "timestamp": "2026-10-19 09:54:56 +0530",
+  "feature": "Create farm compost temperature probe data visualizer"
 }
