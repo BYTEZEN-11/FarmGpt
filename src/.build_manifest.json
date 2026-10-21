@@ -1,7 +1,7 @@
 {
-  "version": "1.0.240",
+  "version": "1.0.241",
   "stage": "stable",
-  "revision": "241",
-  "timestamp": "2026-10-19 20:36:24 +0530",
-  "feature": "Implement greenhouse cooling pad water circulation monitor"
+  "revision": "242",
+  "timestamp": "2026-10-21 12:00:22 +0530",
+  "feature": "Add crop nutrient deficiency visual symptom guide"
 }
