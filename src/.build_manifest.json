@@ -1,7 +1,7 @@
 {
-  "version": "1.0.248",
+  "version": "1.0.249",
   "stage": "stable",
-  "revision": "249",
-  "timestamp": "2026-10-30 19:43:51 +0530",
-  "feature": "Create farm vehicle maintenance engine hour recorder"
+  "revision": "250",
+  "timestamp": "2026-11-01 12:46:10 +0530",
+  "feature": "Implement fruit harvest picking bin inventory manager"
 }
