@@ -1,7 +1,7 @@
 {
-  "version": "1.0.253",
+  "version": "1.0.254",
   "stage": "stable",
-  "revision": "254",
-  "timestamp": "2026-11-07 09:05:41 +0530",
-  "feature": "Add crop chilling hour requirement accumulator"
+  "revision": "255",
+  "timestamp": "2026-11-07 17:08:55 +0530",
+  "feature": "Create farm solar array dust accumulation warning"
 }
