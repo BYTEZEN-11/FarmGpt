@@ -1,7 +1,7 @@
 {
-  "version": "1.0.252",
+  "version": "1.0.253",
   "stage": "stable",
-  "revision": "253",
-  "timestamp": "2026-11-04 14:58:25 +0530",
-  "feature": "Implement farm produce washing sanitation verification"
+  "revision": "254",
+  "timestamp": "2026-11-07 09:05:41 +0530",
+  "feature": "Add crop chilling hour requirement accumulator"
 }
