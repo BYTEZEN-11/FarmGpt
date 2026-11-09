@@ -1,7 +1,7 @@
 {
-  "version": "1.0.255",
+  "version": "1.0.256",
   "stage": "stable",
-  "revision": "256",
-  "timestamp": "2026-11-09 12:11:03 +0530",
-  "feature": "Implement cattle body condition score photographic assistant"
+  "revision": "257",
+  "timestamp": "2026-11-09 16:24:20 +0530",
+  "feature": "Add soil surface crusting risk prediction model"
 }
