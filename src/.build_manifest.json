@@ -1,7 +1,7 @@
 {
-  "version": "1.0.254",
+  "version": "1.0.255",
   "stage": "stable",
-  "revision": "255",
-  "timestamp": "2026-11-07 17:08:55 +0530",
-  "feature": "Create farm solar array dust accumulation warning"
+  "revision": "256",
+  "timestamp": "2026-11-09 12:11:03 +0530",
+  "feature": "Implement cattle body condition score photographic assistant"
 }
