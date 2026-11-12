@@ -1,7 +1,7 @@
 {
-  "version": "1.0.256",
+  "version": "1.0.257",
   "stage": "stable",
-  "revision": "257",
-  "timestamp": "2026-11-09 16:24:20 +0530",
-  "feature": "Add soil surface crusting risk prediction model"
+  "revision": "258",
+  "timestamp": "2026-11-12 10:29:20 +0530",
+  "feature": "Create agricultural weather station wind vane calibration"
 }
