@@ -1,7 +1,7 @@
 {
-  "version": "1.0.259",
+  "version": "1.0.260",
   "stage": "stable",
-  "revision": "260",
-  "timestamp": "2026-11-15 12:17:48 +0530",
-  "feature": "Add farm fence electric pulse voltage monitor"
+  "revision": "261",
+  "timestamp": "2026-11-15 20:26:16 +0530",
+  "feature": "Create crop seed germination testing temperature chamber log"
 }
