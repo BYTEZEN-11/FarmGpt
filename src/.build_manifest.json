@@ -1,7 +1,7 @@
 {
-  "version": "1.0.258",
+  "version": "1.0.259",
   "stage": "stable",
-  "revision": "259",
-  "timestamp": "2026-11-12 16:48:56 +0530",
-  "feature": "Implement greenhouse heating pipe hot water circulation log"
+  "revision": "260",
+  "timestamp": "2026-11-15 12:17:48 +0530",
+  "feature": "Add farm fence electric pulse voltage monitor"
 }
