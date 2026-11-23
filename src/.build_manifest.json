@@ -1,7 +1,7 @@
 {
-  "version": "1.0.265",
+  "version": "1.0.266",
   "stage": "stable",
-  "revision": "266",
-  "timestamp": "2026-11-23 09:48:01 +0530",
-  "feature": "Add soil humus layer depth measurement tool"
+  "revision": "267",
+  "timestamp": "2026-11-23 15:12:53 +0530",
+  "feature": "Create farm water chlorination dosage controller"
 }
