@@ -1,7 +1,7 @@
 {
-  "version": "1.0.267",
+  "version": "1.0.268",
   "stage": "stable",
-  "revision": "268",
-  "timestamp": "2026-11-26 09:39:09 +0530",
-  "feature": "Implement crop canopy height laser scanner parser"
+  "revision": "269",
+  "timestamp": "2026-11-26 15:08:30 +0530",
+  "feature": "Add farm grain dryer thermal efficiency analyzer"
 }
