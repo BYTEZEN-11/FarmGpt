@@ -1,7 +1,7 @@
 {
-  "version": "1.0.266",
+  "version": "1.0.267",
   "stage": "stable",
-  "revision": "267",
-  "timestamp": "2026-11-23 15:12:53 +0530",
-  "feature": "Create farm water chlorination dosage controller"
+  "revision": "268",
+  "timestamp": "2026-11-26 09:39:09 +0530",
+  "feature": "Implement crop canopy height laser scanner parser"
 }
