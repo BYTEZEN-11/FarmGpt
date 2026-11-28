@@ -1,7 +1,7 @@
 {
-  "version": "1.0.268",
+  "version": "1.0.269",
   "stage": "stable",
-  "revision": "269",
-  "timestamp": "2026-11-26 15:08:30 +0530",
-  "feature": "Add farm grain dryer thermal efficiency analyzer"
+  "revision": "270",
+  "timestamp": "2026-11-28 09:36:13 +0530",
+  "feature": "Create poultry ventilation exhaust airflow sensor log"
 }
