@@ -1,7 +1,7 @@
 {
-  "version": "1.0.272",
+  "version": "1.0.273",
   "stage": "stable",
-  "revision": "273",
-  "timestamp": "2026-12-01 13:49:52 +0530",
-  "feature": "Create farm water storage tank leak detection alert"
+  "revision": "274",
+  "timestamp": "2026-12-01 19:19:06 +0530",
+  "feature": "Implement cattle hoof health inspection schedule"
 }
