@@ -1,7 +1,7 @@
 {
-  "version": "1.0.271",
+  "version": "1.0.272",
   "stage": "stable",
-  "revision": "272",
-  "timestamp": "2026-12-01 10:10:38 +0530",
-  "feature": "Add agricultural trade market price disparity detector"
+  "revision": "273",
+  "timestamp": "2026-12-01 13:49:52 +0530",
+  "feature": "Create farm water storage tank leak detection alert"
 }
