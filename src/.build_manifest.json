@@ -1,7 +1,7 @@
 {
-  "version": "1.0.274",
+  "version": "1.0.275",
   "stage": "stable",
-  "revision": "275",
-  "timestamp": "2026-12-04 09:59:19 +0530",
-  "feature": "Add soil pore space aeration percentage calculator"
+  "revision": "276",
+  "timestamp": "2026-12-04 18:43:58 +0530",
+  "feature": "Create precision subsoil ripping depth recommendation"
 }
