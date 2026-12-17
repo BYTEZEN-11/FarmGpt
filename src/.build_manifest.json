@@ -1,7 +1,7 @@
 {
-  "version": "1.0.286",
+  "version": "1.0.287",
   "stage": "stable",
-  "revision": "287",
-  "timestamp": "2026-12-17 16:52:31 +0530",
-  "feature": "Add soil active carbon biological activity tester"
+  "revision": "288",
+  "timestamp": "2026-12-17 18:27:23 +0530",
+  "feature": "Create precision seed drill seed spacing validator"
 }
