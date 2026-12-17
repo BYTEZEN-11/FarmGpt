@@ -1,7 +1,7 @@
 {
-  "version": "1.0.285",
+  "version": "1.0.286",
   "stage": "stable",
-  "revision": "286",
-  "timestamp": "2026-12-17 10:00:54 +0530",
-  "feature": "Implement cattle milk somatic cell count monitor"
+  "revision": "287",
+  "timestamp": "2026-12-17 16:52:31 +0530",
+  "feature": "Add soil active carbon biological activity tester"
 }
