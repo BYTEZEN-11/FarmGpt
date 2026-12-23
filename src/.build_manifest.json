@@ -1,7 +1,7 @@
 {
-  "version": "1.0.290",
+  "version": "1.0.291",
   "stage": "stable",
-  "revision": "291",
-  "timestamp": "2026-12-20 21:11:46 +0530",
-  "feature": "Create farm water pumping station telemetry sync"
+  "revision": "292",
+  "timestamp": "2026-12-23 11:39:51 +0530",
+  "feature": "Implement agricultural machinery maintenance service manual lookup"
 }
