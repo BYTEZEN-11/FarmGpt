@@ -1,7 +1,7 @@
 {
-  "version": "1.0.291",
+  "version": "1.0.292",
   "stage": "stable",
-  "revision": "292",
-  "timestamp": "2026-12-23 11:39:51 +0530",
-  "feature": "Implement agricultural machinery maintenance service manual lookup"
+  "revision": "293",
+  "timestamp": "2026-12-23 18:49:30 +0530",
+  "feature": "Add crop transpiration rate infrared sensor monitor"
 }
