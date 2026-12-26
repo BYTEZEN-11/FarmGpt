@@ -1,7 +1,7 @@
 {
-  "version": "1.0.292",
+  "version": "1.0.293",
   "stage": "stable",
-  "revision": "293",
-  "timestamp": "2026-12-23 18:49:30 +0530",
-  "feature": "Add crop transpiration rate infrared sensor monitor"
+  "revision": "294",
+  "timestamp": "2026-12-26 12:27:52 +0530",
+  "feature": "Create farm biogas pressure relief valve tester"
 }
