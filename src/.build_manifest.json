@@ -1,7 +1,7 @@
 {
-  "version": "1.0.293",
+  "version": "1.0.294",
   "stage": "stable",
-  "revision": "294",
-  "timestamp": "2026-12-26 12:27:52 +0530",
-  "feature": "Create farm biogas pressure relief valve tester"
+  "revision": "295",
+  "timestamp": "2026-12-26 19:37:17 +0530",
+  "feature": "Implement pasture overseeding seasonal timing guide"
 }
