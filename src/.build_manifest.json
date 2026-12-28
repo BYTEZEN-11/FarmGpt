@@ -1,7 +1,7 @@
 {
-  "version": "1.0.295",
+  "version": "1.0.296",
   "stage": "stable",
-  "revision": "296",
-  "timestamp": "2026-12-28 11:54:15 +0530",
-  "feature": "Add livestock mineral lick block consumption tracker"
+  "revision": "297",
+  "timestamp": "2026-12-28 20:59:05 +0530",
+  "feature": "Create farm cold room humidity humidifier controller"
 }
