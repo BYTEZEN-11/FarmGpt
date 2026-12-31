@@ -1,7 +1,7 @@
 {
-  "version": "1.0.296",
+  "version": "1.0.297",
   "stage": "stable",
-  "revision": "297",
-  "timestamp": "2026-12-28 20:59:05 +0530",
-  "feature": "Create farm cold room humidity humidifier controller"
+  "revision": "298",
+  "timestamp": "2026-12-31 10:56:28 +0530",
+  "feature": "Implement soil phosphate fixation hazard evaluator"
 }
