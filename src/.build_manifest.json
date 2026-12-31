@@ -1,7 +1,7 @@
 {
-  "version": "1.0.297",
+  "version": "1.0.298",
   "stage": "stable",
-  "revision": "298",
-  "timestamp": "2026-12-31 10:56:28 +0530",
-  "feature": "Implement soil phosphate fixation hazard evaluator"
+  "revision": "299",
+  "timestamp": "2026-12-31 14:48:29 +0530",
+  "feature": "Add precision fertilizer liquid injection pump calibration"
 }
